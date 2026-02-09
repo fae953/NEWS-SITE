@@ -30,12 +30,12 @@ fetch('https://jsonplaceholder.typicode.com/posts?_limit=6')
 
       const imagePath = "img/news.jpg";
       card.innerHTML = `
-       <img src="${imagePath}" alt="Post image" class="card-img"/>
+      <div> <img src="${imagePath}" alt="Post image" class="card-img"/> <div/>
       <a href="post.html?id=${post.id}" class="post-link">${post.title}</a> <br/> <br/> 
         <button class="delete-btn">Delete</button>
       `;
 
-      //event listener for Delete button
+      // Delete button
       card.querySelector(".delete-btn").addEventListener("click", () => {
         fetch(`https://jsonplaceholder.typicode.com/posts/${post.id}`, {
           method: "DELETE",
