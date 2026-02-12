@@ -11,7 +11,7 @@ fetch(`https://jsonplaceholder.typicode.com/posts/${postId}`)
       <h2>${post.title}</h2>
       <p>${post.body}</p>
       <small>User ID: ${post.userId}, Post ID: ${post.id}</small>
-      <h3>Comments</h3>
+      <h3>COMMENTS</h3>
       <div id="comments"></div>
     `;
 
@@ -34,6 +34,4 @@ fetch(`https://jsonplaceholder.typicode.com/posts/${postId}`)
         console.error("Error fetching comments:", error);
       });
   })
-  .catch((error) => {
-    console.error("Error fetching post:", error);
-  });
+  
